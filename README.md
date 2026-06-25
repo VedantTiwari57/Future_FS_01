@@ -75,7 +75,7 @@ The portfolio serves as a digital resume and professional profile that can be ho
 
 ## Project Structure
 
-```text
+`
 personal-portfolio-website/
 │
 ├── index.html
@@ -88,26 +88,6 @@ personal-portfolio-website/
 │
 └── screenshots/
 ```
-
----
-
-## Installation
-
-1. Clone the repository
-
-```bash
-git clone https://github.com/your-username/personal-portfolio-website.git
-```
-
-2. Open the project folder
-
-```bash
-cd personal-portfolio-website
-```
-
-3. Run the project
-
-Open `index.html` in your browser.
 
 ---
 
